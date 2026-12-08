@@ -145,6 +145,41 @@ fn main() -> ExitCode {
             let (Some(name), Some(ver)) = (rest.first(), rest.get(1)) else {
                 usage()
             };
+            // Optional metadata flags: --desc "..." --url "..." --license "..."
+            let mut desc = String::new();
+            let mut pkgurl = String::new();
+            let mut lic = String::from("MIT");
+            let mut i = 2;
+            while i < rest.len() {
+                match rest[i].as_str() {
+                    "--desc" => {
+                        desc = rest.get(i + 1).cloned().unwrap_or_default();
+                        i += 2;
+                    }
+                    "--url" => {
+                        pkgurl = rest.get(i + 1).cloned().unwrap_or_default();
+                        i += 2;
+                    }
+                    "--license" => {
+                        lic = rest.get(i + 1).cloned().unwrap_or_else(|| "MIT".into());
+                        i += 2;
+                    }
+                    _ => i += 1,
+                }
+            }
+            if desc.is_empty() {
+                desc = name
+                    .split(['-', '_'])
+                    .map(|w| {
+                        let mut c = w.chars();
+                        match c.next() {
+                            Some(f) => f.to_uppercase().collect::<String>() + c.as_str(),
+                            None => String::new(),
+                        }
+                    })
+                    .collect::<Vec<_>>()
+                    .join(" ");
+            }
             let p = sigmaos_alpm_python::Pkgbuild::new()
                 .name(name.clone())
                 .and_then(|p| p.pkgver(ver.clone()))
@@ -155,9 +190,9 @@ fn main() -> ExitCode {
                 Ok(out) => {
                     // Prepend a build() stub the model cannot express.
                     pout_raw!("{out}");
-                    pout!("pkgdesc=\"TODO: package description\"");
-                    pout!("url=\"https://example.com\"");
-                    pout!("license=(MIT)");
+                    pout!("pkgdesc=\"{desc}\"");
+                    pout!("url=\"{pkgurl}\"");
+                    pout!("license=({lic})");
                     pout!("\nbuild() {{");
                     pout!("\tcd \"$srcdir\"");
                     pout!("\t./configure --prefix=/usr");
