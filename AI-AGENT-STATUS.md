@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-alpm-python
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 - **Implementation:** Rust crate — 2 source file(s), ~763 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** docs: update COMPONENT.toml description to match implementation (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
