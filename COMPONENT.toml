@@ -3,7 +3,7 @@ name = "SigmaOS-alpm-python"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render."
 upstream = []
 
 [contract]
