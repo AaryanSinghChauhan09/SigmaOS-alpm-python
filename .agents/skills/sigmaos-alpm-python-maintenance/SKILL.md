@@ -1,6 +1,6 @@
 ---
 name: sigmaos-alpm-python-maintenance
-description: Maintain SigmaOS-alpm-python (system): SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
+description: "Maintain SigmaOS-alpm-python (system): SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render."
 ---
 
 # SigmaOS-alpm-python Maintenance & Parity Skill
