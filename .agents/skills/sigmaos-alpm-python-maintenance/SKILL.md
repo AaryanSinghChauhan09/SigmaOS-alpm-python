@@ -19,7 +19,7 @@ Use this skill whenever modifying `SigmaOS-alpm-python` code, tests, manifests, 
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| | **Tier** | Not recorded | |
+| **Tier** | Not recorded |
 | **Provides** | "component" |
 | **Depends on** | None declared |
 
@@ -44,9 +44,11 @@ Use this skill whenever modifying `SigmaOS-alpm-python` code, tests, manifests, 
 
 ### 3.2 Component-Specific Rules
 
-### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+### Python-Specific Rules
+- **Type Hints:** All public functions must have type annotations.
+- **Testing:** `pytest` with AAA pattern; failure-path tests required.
+- **Linting:** `ruff` or `flake8` with zero warnings.
+- **No Secrets:** Use `python-dotenv` or environment variables; never commit `.env`.
 
 ### 3.3 Build & Test Commands
 
