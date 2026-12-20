@@ -1,6 +1,6 @@
 # SigmaOS-alpm-python
 
-GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 
 ## Overview
 
