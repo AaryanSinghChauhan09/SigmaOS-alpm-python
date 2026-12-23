@@ -3,6 +3,7 @@ name = "sigmaos_alpm_python"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-python"
 description = "SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render."
 
 [dependencies]
