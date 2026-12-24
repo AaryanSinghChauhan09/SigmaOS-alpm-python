@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-alpm-python` code, tests, manifests, 
 |-------|-------|
 | **Name** | `SigmaOS-alpm-python` |
 | **Kebab** | `alpm-python` |
-| **Description** | SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render. |
+| **Description** | PKGBUILD model: validated metadata, source+checksum pairs, deterministic render. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

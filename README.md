@@ -1,6 +1,6 @@
 # SigmaOS-alpm-python
 
-- **Description:** SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
+- **Description:** PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~763 non-empty LOC
 - **Tests:** `tests/` present

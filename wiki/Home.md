@@ -1,10 +1,10 @@
 # SigmaOS-alpm-python
 
-SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
+PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 
 ## Overview
 
-`SigmaOS-alpm-python` — SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render. It follows the fleet-wide
+`SigmaOS-alpm-python` — PKGBUILD model: validated metadata, source+checksum pairs, deterministic render. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
